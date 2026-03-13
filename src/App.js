@@ -1,11 +1,14 @@
 import './App.css';
-import Condicional from './components/eventos/Condicional';
+import OutraLista from './components/OutraLista';
+
+const meusItens = ['React', 'Vue', 'Angular'];
 
 function App() {
   return (
     <div className="App">
-      <h1> Renderização Condicional</h1>
-      <Condicional />
+      <h1> Renderização de listas</h1>
+      <OutraLista itens={meusItens} />
+      <OutraLista itens={[]} />
     </div>
   );
 }
